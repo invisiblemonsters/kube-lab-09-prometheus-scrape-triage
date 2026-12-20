@@ -1,0 +1,25 @@
+{
+  "apiVersion": "v1",
+  "kind": "Service",
+  "metadata": {
+    "name": "demo-metrics",
+    "namespace": "demo",
+    "labels": {
+      "app": "demo-metrics"
+    }
+  },
+  "spec": {
+    "ports": [
+      {
+        "name": "9090-9090",
+        "protocol": "TCP",
+        "port": 9090,
+        "targetPort": 9090
+      }
+    ],
+    "selector": {
+      "app": "demo-metrics"
+    },
+    "type": "ClusterIP"
+  }
+}

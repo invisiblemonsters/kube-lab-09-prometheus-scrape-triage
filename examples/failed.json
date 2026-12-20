@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__meta_kubernetes_namespace": "other",
+          "__meta_kubernetes_service_name": "demo-metrics",
+          "__address__": "pod-c.example.invalid:9090"
+        },
+        "labels": {
+          "job": "demo-observability",
+          "instance": "pod-c.example.invalid:9090"
+        },
+        "scrapePool": "demo-observability",
+        "scrapeUrl": "http://pod-c.example.invalid:9090/metrics",
+        "lastError": "server returned HTTP status 503 Service Unavailable",
+        "lastScrape": "2025-01-15T11:59:45.123456789Z",
+        "health": "down"
+      },
+      {
+        "discoveredLabels": {
+          "__meta_kubernetes_namespace": "demo",
+          "__meta_kubernetes_service_name": "demo-metrics",
+          "__address__": "pod-a.example.invalid:9090"
+        },
+        "labels": {
+          "job": "demo-observability",
+          "instance": "pod-a.example.invalid:9090"
+        },
+        "scrapePool": "demo-observability",
+        "scrapeUrl": "http://pod-a.example.invalid:9090/metrics",
+        "lastError": "",
+        "lastScrape": "2025-01-15T11:59:45.123456789Z",
+        "health": "up"
+      },
+      {
+        "discoveredLabels": {
+          "__meta_kubernetes_namespace": "demo",
+          "__meta_kubernetes_service_name": "demo-metrics",
+          "__address__": "pod-b.example.invalid:9090"
+        },
+        "labels": {
+          "job": "demo-observability",
+          "instance": "pod-b.example.invalid:9090"
+        },
+        "scrapePool": "demo-observability",
+        "scrapeUrl": "http://pod-b.example.invalid:9090/metrics",
+        "lastError": "server returned HTTP status 503 Service Unavailable",
+        "lastScrape": "2025-01-15T11:59:45.123456789Z",
+        "health": "down"
+      }
+    ],
+    "droppedTargets": []
+  }
+}
